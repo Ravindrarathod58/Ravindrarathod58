@@ -1,11 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ravindra+Rathod;Frontend+Developer;React+%26+JavaScript+Engineer;Building+clean+and+scalable+UIs" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ravindra+Rathod;Full+Stack+Developer;React+%26+JavaScript+Engineer;Building+clean+and+scalable+UIs" alt="Typing SVG" />
 
 <br/>
-<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-codemagicx.in-F7DF1E?style=for-the-badge&labelColor=0d1117)](https://ravindra.codemagicx.in)
+[![Portfolio](https://img.shields.io/badge/Portfolio-codemagicx.in-F7DF1E?style=for-the-badge&labelColor=0d1117)](https://codemagicx.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravindra-rathod-185096261/)
 [![Gmail](https://img.shields.io/badge/Gmail-Mail_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:r.ravindrs58@gmail.com)
 [![GitHub](https://img.shields.io/github/followers/Ravindrarathod58?label=Follow&style=for-the-badge&color=F7DF1E&labelColor=0d1117)](https://github.com/Ravindrarathod58)
@@ -26,7 +25,7 @@ const Ravindra = () => {
     role      : "Full Stack Developer — React, JavaScript & Java",
     location  : "India",
     focus     : "Building clean, scalable, and performant web applications",
-    learning  : ["Next.js", "Redux Toolkit", "TypeScript", "Spring Boot", "AWS"],
+    learning  : ["Redux Toolkit", "TypeScript", "Spring Boot", "AWS"],
     openTo    : ["Open Source", "Freelance", "Full-time Roles"],
     funFact   : "I debug with console.log() and I'm not ashamed.",
   };
@@ -34,6 +33,39 @@ const Ravindra = () => {
   return <Developer {...profile} />;
 };
 ```
+
+---
+
+### Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[CodeMagicx](https://codemagicx.in)**
+
+CodeQuest — a next-generation gamified learning platform built on **Next.js 16 (App Router)**. XP, ranks, quests, bosses, and rewards turn coursework into a game.
+
+`Next.js 16` `App Router` `Gamification`
+
+</td>
+<td width="50%" valign="top">
+
+**[NexCode](https://nexcode.codemagicx.in)**
+
+An online coding classroom built for education institutes, with role-based access control across **student, instructor, and admin** roles.
+
+`RBAC` `Classroom` `EdTech`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![View Portfolio](https://img.shields.io/badge/See_all_projects-codemagicx.in-F7DF1E?style=for-the-badge&labelColor=0d1117)](https://codemagicx.in)
+
+</div>
 
 ---
 
@@ -97,7 +129,7 @@ const Ravindra = () => {
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Ravindrarathod58&hide_border=true&background=0d1117&stroke=F7DF1E&ring=F7DF1E&fire=61DAFB&currStreakLabel=F7DF1E&sideLabels=c9d1d9&dates=c9d1d9" />
+  <img src="https://streak-stats.demolab.com?user=Ravindrarathod58&hide_border=true&background=0d1117&stroke=F7DF1E&ring=F7DF1E&fire=61DAFB&currStreakLabel=F7DF1E&sideLabels=c9d1d9&dates=c9d1d9" />
 </div>
 
 <br/>
@@ -116,33 +148,16 @@ const Ravindra = () => {
 
 ---
 
-### Current Focus
+### Currently
 
 ```js
-// status.js — 2025
+// status.js
 
 module.exports = {
-  building  : "Full-stack apps with React, Node.js, Express and Spring Boot",
-  exploring : ["Next.js", "Redux Toolkit", "TypeScript", "Microservices", "AWS"],
+  building  : "CodeMagicx and NexCode — Next.js apps for gamified & institutional learning",
+  exploring : ["Redux Toolkit", "TypeScript", "Microservices", "AWS"],
   goal      : "Ship meaningful products. Write clean code. Keep learning.",
 };
-```
-
----
-
-### 2025 Goals
-
-```
- [ ]  Build 3+ production-grade React projects
- [ ]  Master Next.js — SSR, SSG, and App Router
- [ ]  Go deep on Redux Toolkit and Zustand
- [ ]  Build a microservices project with Spring Boot
- [ ]  Contribute to 5+ open source JS / React repos
- [ ]  Earn AWS Cloud Practitioner certification
- [ ]  Publish technical articles on React and JS patterns
- [ ]  Mentor junior developers
-
- Progress  ████░░░░░░░░░░░  30%
 ```
 
 ---
@@ -173,12 +188,12 @@ module.exports = {
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravindra-rathod-185096261/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:r.ravindrs58@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-F7DF1E?style=for-the-badge&logo=vercel&logoColor=black)](https://ravindra.codemagicx.in)
+[![Portfolio](https://img.shields.io/badge/Portfolio-F7DF1E?style=for-the-badge&logo=vercel&logoColor=black)](https://codemagicx.in)
 
 <br/>
 
 ---
 
-<sub>Ravindrarathod58 &nbsp;·&nbsp; React, JavaScript & Java Developer &nbsp;·&nbsp; 2025</sub>
+<sub>Ravindrarathod58 &nbsp;·&nbsp; React, JavaScript & Java Developer</sub>
 
 </div>
