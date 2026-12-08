@@ -1,33 +1,33 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ravindra+Rathod;Full+Stack+Developer;React+%26+JavaScript+Engineer;Building+clean+and+scalable+UIs" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7DF1E,100:0d1117&height=200&section=header&text=Ravindra%20Rathod&fontSize=52&fontColor=0d1117&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=58&descColor=0d1117" alt="header" width="100%" />
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=700&lines=React+%26+JavaScript+Engineer;Java+%2B+Spring+Boot+Backend+Developer;Building+clean+and+scalable+UIs;Shipping+EdTech+products+people+actually+use" alt="Typing SVG" />
+
+<br/><br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-codemagicx.in-F7DF1E?style=for-the-badge&labelColor=0d1117)](https://codemagicx.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravindra-rathod-185096261/)
 [![Gmail](https://img.shields.io/badge/Gmail-Mail_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:r.ravindrs58@gmail.com)
-[![GitHub](https://img.shields.io/github/followers/Ravindrarathod58?label=Follow&style=for-the-badge&color=F7DF1E&labelColor=0d1117)](https://github.com/Ravindrarathod58)
+[![Followers](https://img.shields.io/github/followers/Ravindrarathod58?label=Follow&style=for-the-badge&color=F7DF1E&labelColor=0d1117)](https://github.com/Ravindrarathod58)
 
-<img src="https://komarev.com/ghpvc/?username=Ravindrarathod58&label=Profile+Views&color=F7DF1E&style=flat-square&labelColor=0d1117" />
+<img src="https://komarev.com/ghpvc/?username=Ravindrarathod58&label=Profile+Views&color=F7DF1E&style=flat-square&labelColor=0d1117" alt="views" />
 
 </div>
 
-<br/>
-
 ---
 
-### About Me
+## 👨‍💻 About Me
 
 ```jsx
 const Ravindra = () => {
   const profile = {
-    role      : "Full Stack Developer — React, JavaScript & Java",
-    location  : "India",
-    focus     : "Building clean, scalable, and performant web applications",
-    learning  : ["Redux Toolkit", "TypeScript", "Spring Boot", "AWS"],
-    openTo    : ["Open Source", "Freelance", "Full-time Roles"],
-    funFact   : "I debug with console.log() and I'm not ashamed.",
+    role     : "Full Stack Developer — React, JavaScript & Java",
+    location : "India 🇮🇳",
+    focus    : "Clean, scalable, and performant web applications",
+    learning : ["Redux Toolkit", "TypeScript", "Spring Boot", "AWS"],
+    openTo   : ["Open Source", "Freelance", "Full-time Roles"],
+    funFact  : "I debug with console.log() and I'm not ashamed.",
   };
 
   return <Developer {...profile} />;
@@ -36,26 +36,28 @@ const Ravindra = () => {
 
 ---
 
-### Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[CodeMagicx](https://codemagicx.in)**
+### 🎮 [CodeMagicx](https://codemagicx.in)
+**CodeQuest** — a gamified learning platform where XP, ranks, quests, bosses and rewards turn coursework into a game.
 
-CodeQuest — a next-generation gamified learning platform built on **Next.js 16 (App Router)**. XP, ranks, quests, bosses, and rewards turn coursework into a game.
-
-`Next.js 16` `App Router` `Gamification`
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=next.js&logoColor=white)
+![App Router](https://img.shields.io/badge/App_Router-F7DF1E?style=flat-square&labelColor=0d1117)
+![Gamification](https://img.shields.io/badge/Gamification-764ABC?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-**[NexCode](https://nexcode.codemagicx.in)**
+### 🏫 [NexCode](https://nexcode.codemagicx.in)
+An online coding classroom for education institutes, with role-based access control for **students, instructors and admins**.
 
-An online coding classroom built for education institutes, with role-based access control across **student, instructor, and admin** roles.
-
-`RBAC` `Classroom` `EdTech`
+![RBAC](https://img.shields.io/badge/RBAC-F7DF1E?style=flat-square&labelColor=0d1117)
+![Classroom](https://img.shields.io/badge/Classroom-339933?style=flat-square)
+![EdTech](https://img.shields.io/badge/EdTech-0A66C2?style=flat-square)
 
 </td>
 </tr>
@@ -63,96 +65,69 @@ An online coding classroom built for education institutes, with role-based acces
 
 <div align="center">
 
-[![View Portfolio](https://img.shields.io/badge/See_all_projects-codemagicx.in-F7DF1E?style=for-the-badge&labelColor=0d1117)](https://codemagicx.in)
+[![See all projects](https://img.shields.io/badge/See_all_projects-codemagicx.in-F7DF1E?style=for-the-badge&labelColor=0d1117)](https://codemagicx.in)
 
 </div>
 
 ---
 
-### Tech Stack
+## 📌 Latest Activity
+
+_Auto-updated daily from my public repositories._
+
+<!--START_SECTION:repos-->
+<!--END_SECTION:repos-->
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages**
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,java,html,css" alt="languages" />
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwind,bootstrap" alt="frontend" />
 
-**Frontend**
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring" alt="backend" />
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+**Databases**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres" alt="databases" />
 
-**Styling**
-
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=ant-design&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
+**Tools & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,eclipse,vscode,aws" alt="tools" />
 
 </div>
 
 ---
 
-### GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ravindrarathod58&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=F7DF1E&icon_color=61DAFB&text_color=c9d1d9" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ravindrarathod58&layout=compact&hide_border=true&bg_color=0d1117&title_color=F7DF1E&text_color=c9d1d9&langs_count=8" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ravindrarathod58&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=F7DF1E&icon_color=61DAFB&text_color=c9d1d9" alt="stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ravindrarathod58&layout=compact&hide_border=true&bg_color=0d1117&title_color=F7DF1E&text_color=c9d1d9&langs_count=8" alt="top languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Ravindrarathod58&hide_border=true&background=0d1117&stroke=F7DF1E&ring=F7DF1E&fire=61DAFB&currStreakLabel=F7DF1E&sideLabels=c9d1d9&dates=c9d1d9" />
+  <img src="https://streak-stats.demolab.com?user=Ravindrarathod58&hide_border=true&background=0d1117&stroke=F7DF1E&ring=F7DF1E&fire=61DAFB&currStreakLabel=F7DF1E&sideLabels=c9d1d9&dates=c9d1d9" alt="streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ravindrarathod58&bg_color=0d1117&color=F7DF1E&line=61DAFB&point=F7DF1E&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ravindrarathod58&bg_color=0d1117&color=F7DF1E&line=61DAFB&point=F7DF1E&area=true&hide_border=true" alt="activity graph" />
 </div>
 
 ---
 
-### GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ravindrarathod58&theme=darkhub&no-frame=true&margin-w=12&margin-h=12&column=4&no-bg=true" />
-</div>
-
----
-
-### Currently
+## 🎯 Currently
 
 ```js
 // status.js
-
 module.exports = {
   building  : "CodeMagicx and NexCode — Next.js apps for gamified & institutional learning",
   exploring : ["Redux Toolkit", "TypeScript", "Microservices", "AWS"],
@@ -162,17 +137,19 @@ module.exports = {
 
 ---
 
-### Contribution Snake
+## 🐍 Contribution Snake
 
 <div align="center">
-
-![Snake](https://github.com/Ravindrarathod58/Ravindrarathod58/blob/output/github-contribution-grid-snake-dark.svg)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ravindrarathod58/Ravindrarathod58/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ravindrarathod58/Ravindrarathod58/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Ravindrarathod58/Ravindrarathod58/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
 ---
 
-### Let's Connect
+## 🤝 Let's Connect
 
 <div align="center">
 
@@ -184,15 +161,11 @@ module.exports = {
 />
 ```
 
-<br/>
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravindra-rathod-185096261/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:r.ravindrs58@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-F7DF1E?style=for-the-badge&logo=vercel&logoColor=black)](https://codemagicx.in)
 
-<br/>
-
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:F7DF1E&height=120&section=footer" alt="footer" width="100%" />
 
 <sub>Ravindrarathod58 &nbsp;·&nbsp; React, JavaScript & Java Developer</sub>
 
